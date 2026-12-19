@@ -54,6 +54,7 @@ print("Division:", obj.Division(a, b))
 else:
 
 print("Division is not possible")
+```
 ## Output Example
 Enter first number: 20
 
