@@ -39,8 +39,8 @@ del obj
 ```
 
 ## 🧪 Output
-Alive
-Object is being destroyed
+### Alive
+### Object is being destroyed
 
 ## Result
 This program executed successfully
