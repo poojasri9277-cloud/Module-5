@@ -56,18 +56,7 @@ else:
 print("Division is not possible")
 ```
 ## Output Example
-Enter first number: 20
-
-Enter second number: 10
-
-Addition: 30
-
-Subtraction: 10
-
-Division: 2.0
-```
-
-## Output Example
 <img width="555" height="202" alt="image" src="https://github.com/user-attachments/assets/067d01c7-48f9-4751-92ed-7add94b2bda0" />
-## Result 
-: Thus, the Python program to perform arithmetic operations using multiple inheritance was executed successfully.
+
+## Result :
+Thus, the Python program to perform arithmetic operations using multiple inheritance was executed successfully.
