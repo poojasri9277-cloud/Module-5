@@ -61,6 +61,7 @@ print("Name:", obj.getName())
 print("Age:", obj.getAge())
 
 print("Location:", obj.getLocation())
+
 ```
 
 ## Sample Output
