@@ -85,7 +85,8 @@ p.displayPatient()
 ```
 
 ## Sample Output
-<img width="343" height="670" alt="image" src="https://github.com/user-attachments/assets/61e6199a-5088-48eb-9ace-1bab80f875fc" />
+<img width="672" height="511" alt="image" src="https://github.com/user-attachments/assets/8d18a631-97e0-4445-b8ff-d4d3613bbf22" />
+
 
 ## Result
 Thus, the Python program to demonstrate Hierarchical Inheritance using a base class Details and derived classes Employee and Patient was successfully executed.
