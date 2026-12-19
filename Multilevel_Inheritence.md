@@ -64,7 +64,15 @@ print("Location:", obj.getLocation())
 ```
 
 ## Sample Output
-![Uploading image.png…]()
+Enter name: Poojasri
+Enter age: 18
+Enter location: Chennai
+
+Person Details
+Name: Poojasri
+Age: 18
+Location: Chennai
+
 
 ##  Result
 Thus, the Python program to demonstrate Multilevel Inheritance using the classes Parent, Child, and Grandchild was successfully executed.
