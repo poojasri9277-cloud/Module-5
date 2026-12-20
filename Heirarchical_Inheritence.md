@@ -85,7 +85,8 @@ p.displayPatient()
 ```
 
 ## Sample Output
-<img width="672" height="511" alt="image" src="https://github.com/user-attachments/assets/8d18a631-97e0-4445-b8ff-d4d3613bbf22" />
+<img width="358" height="531" alt="image" src="https://github.com/user-attachments/assets/f329bf72-b2e2-4f6d-9715-2d25ba24d16d" />
+
 
 
 ## Result
